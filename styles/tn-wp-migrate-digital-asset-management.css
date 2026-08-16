@@ -1,0 +1,173 @@
+.twdam-admin-wrap {
+    max-width: 1280px;
+}
+
+.twdam-card {
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    margin-top: 18px;
+    padding: 20px;
+}
+
+.twdam-card h2 {
+    margin-top: 0;
+}
+
+.twdam-card label {
+    display: block;
+    margin: 14px 0 6px;
+}
+
+.twdam-card-heading {
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    justify-content: space-between;
+}
+
+.twdam-card-heading h2 {
+    margin-bottom: 0;
+}
+
+.twdam-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.twdam-status-list {
+    display: grid;
+    gap: 8px;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    margin: 18px 0 0;
+}
+
+.twdam-status-list div {
+    background: #f6f7f7;
+    padding: 12px;
+}
+
+.twdam-status-list dt {
+    color: #646970;
+    font-size: 12px;
+    margin-bottom: 4px;
+}
+
+.twdam-status-list dd {
+    font-weight: 600;
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+.twdam-message {
+    margin: 16px 0 0;
+}
+
+.twdam-message:empty {
+    display: none;
+}
+
+.twdam-summary {
+    display: grid;
+    gap: 12px;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    margin: 18px 0;
+}
+
+.twdam-summary > div {
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    padding: 16px;
+}
+
+.twdam-summary strong,
+.twdam-summary span {
+    display: block;
+}
+
+.twdam-summary strong {
+    font-size: 24px;
+    margin-bottom: 4px;
+}
+
+.twdam-summary .twdam-sync-state {
+    align-items: center;
+    display: flex;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.twdam-sync-state.is-synced {
+    border-left: 4px solid #00a32a;
+}
+
+.twdam-sync-state.has-differences {
+    border-left: 4px solid #dba617;
+}
+
+.twdam-result-group {
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    margin-bottom: 12px;
+}
+
+.twdam-result-group summary {
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 14px 16px;
+}
+
+.twdam-result-group summary:focus {
+    box-shadow: inset 0 0 0 2px #2271b1;
+    outline: 0;
+}
+
+.twdam-result-group summary span {
+    color: #646970;
+    font-weight: 400;
+}
+
+.twdam-table-scroll {
+    border-top: 1px solid #c3c4c7;
+    overflow-x: auto;
+    padding: 16px;
+}
+
+.twdam-table-scroll code {
+    overflow-wrap: anywhere;
+    white-space: normal;
+}
+
+.twdam-actions .is-busy::before,
+#twdam-save-connect.is-busy::before {
+    animation: twdam-spin 0.8s linear infinite;
+    border: 2px solid currentColor;
+    border-right-color: transparent;
+    border-radius: 50%;
+    content: "";
+    display: inline-block;
+    height: 12px;
+    margin-right: 7px;
+    vertical-align: -2px;
+    width: 12px;
+}
+
+@keyframes twdam-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@media (max-width: 782px) {
+    .twdam-card {
+        padding: 16px;
+    }
+
+    .twdam-actions,
+    .twdam-actions .button {
+        width: 100%;
+    }
+}
+
