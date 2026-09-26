@@ -1,7 +1,7 @@
 # WP Migrate - Digital Asset Management
 
 Author: Techn  
-Version: 0.1.0  
+Version: 0.1.1<br>
 Status: MVP  
 
 ## Purpose
@@ -37,7 +37,7 @@ Manually reconcile media references on non-production WordPress environments wit
 - WP Migrate Pro must be installed and active on both connected sites.
 - PROD must permit both Push and Pull and must report the WordPress environment type `production`. The `twdam_is_production_site` filter can be used by controlled hosting configuration when necessary.
 - All reconciliation is administrator-triggered. The plugin registers no cron jobs, background schedules, or automatic post-migration actions.
-- Version 0.1.0 is a reconciliation foundation. It reports local-only assets but does not yet package or promote them to PROD.
+- Version 0.1.1 is a reconciliation foundation. It reports local-only assets but does not yet package or promote them to PROD.
 - The MVP catalogue supports up to 5,000 production images, 5,000 content records, and 10,000 candidate post-meta records per manual operation. Truncation is reported.
 - Resync updates deterministic URL matches and materializes missing featured images. It never deletes media or writes to PROD.
 - Store and handle WP Migrate Connection Info with the same care as administrator credentials.
@@ -49,3 +49,7 @@ Manually reconcile media references on non-production WordPress environments wit
 - Add configurable adapters for builder data, Options, term meta, and attachment relationships.
 - Add release dependency integration with WP Migrate - Release Management while keeping both plugins independently operable.
 
+
+## Controller integration — 0.1.1
+
+Remove independent GitHub update checks and delegate updates to Techn Update Controller. Keep Beta readiness and existing feature settings, package identity and domain restrictions. Previous standalone GitHub update instructions are superseded.
